@@ -31,8 +31,6 @@ Passive:
 
 **Abillities:**
 
-M1 (X)
-
 **Punch**:
 - Cooldown: 1 sec.
 - Damage: 45
