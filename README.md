@@ -44,7 +44,7 @@ Passive:
 **FOUND YOU (Invisibility)**:
 - Cooldown: 20 sec.
 - Duration time: 15 sec.
-- X stops abruptly, creating a blue glow around himself and emitting a distinctive sound. At this point, he becomes invisible and invulnerable to any damage, receiving a significant increase in movement speed. All his actions become absolutely silent, and indicators of other players appear on the screen. At the end of the ability, a blue glow flashes in X's place again and a sound is heard, and his head appears on the screen nearby for players. While the ability is active, skills that have not had time to recharge are frozen and begin to recover only after its completion. You can exit invisibility earlier by pressing the ability button again.
+- X stops abruptly, creating a blue glow around himself and emitting a distinctive sound. At this point, he becomes invisible and invulnerable to any damage, receiving a significant increase in movement speed. All his actions become absolutely silent, and indicators of other players appear on the screen, but the edges of the screen are darker. At the end of the ability, a blue glow flashes in X's place again and a sound is heard, and his head appears on the screen nearby for players. While the ability is active, skills that have not had time to recharge are frozen and begin to recover only after its completion. You can exit invisibility earlier by pressing the ability button again.
 
 **Spindash**:
 - Cooldown: 15 sec.
